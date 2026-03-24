@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimora | متجر ملابس</title>
+  <link rel="stylesheet" href="css/mnauerr.css">
+
+</head>
+<body>
+  <div id="toast">تمت إضافة المنتج للسلة ✅</div>
+<!-- زر السلة العائم -->
+<div id="cartButton" onclick="toggleCart()">
+  🛒 <span id="cartCount">0</span>
+</div>
+
+<!-- صندوق السلة المخفي -->
+<div id="cartSidebar">
+  <h3>سلة المشتريات</h3>
+  <ul id="cartList"></ul>
+  <button onclick="sendWhatsApp()">طلب عبر واتساب</button>
+</div>
+
+<div class="top-alert" id="topAlert">
+  🚚 توصيل سريع داخل الموصل خلال يومين
+  <span class="close-alert" onclick="closeAlert()">✕</span>
+</div>
+
+<header>
+  <h1>Dimora</h1>
+  <p>أفضل صيحات الموضة بين يديك</p>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#products">المنتجات</a></li>
+      <li><a href="#footer">الفوتر</a></li>
+      <li><a href="#costmors">اراء العملاء</a></li>
+       <li><a href="#math">الأسئلة الشائعة </a></li>
+    </ul>
+  </nav> 
+</header>
+
+<header class="hero">
+  <div class="hero-overlay">
+    <h1>أهلاً بك في Dimora</h1>
+    <p>أفضل صيحات الموضة بين يديك</p>
+    
+    <a href="#products" class="hero-btn">تسوق الآن</a>
+  </div>
+</header>
+<!-- العنوان فوق المنتجات -->
+<h2 class="products-title">المنتجات</h2>
+
+<section class="products" id="products">
+
+  <!-- product -->
+
+  <!-- فقط اغيّر الاسم والصورة 
+   المنتجات-->
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+    <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+   <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+
+  <div class="card">
+  <img src="image/3.jpg" />
+  <h3>فستان أنيق</h3>
+
+  <button class="more-btn" onclick="toggleInfo(this)">
+    المقاس - اللون
+  </button>
+  <div class="extra-info">
+
+    <p>اختر المقاس:</p>
+    <div class="sizes">
+      <span onclick="selectSize(this)">M</span>
+      <span onclick="selectSize(this)">L</span>
+      <span onclick="selectSize(this)">XL</span>
+    </div>
+
+    <p>اختر اللون:</p>
+    <div class="colors">
+      <span onclick="selectColor(this)">أسود</span>
+      <span onclick="selectColor(this)">أبيض</span>
+      <span onclick="selectColor(this)">وردي</span>
+    </div>
+
+    <button onclick="addToCart('فستان أنيق', selectedColor, selectedSize)">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+
+
+
+ 
+
+
+
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const faqButtons = document.querySelectorAll('.faq-question');
+
+  faqButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const answer = btn.nextElementSibling;
+
+      // Toggle max-height
+      if(answer.style.maxHeight){
+        answer.style.maxHeight = null;
+        btn.querySelector('.faq-icon').textContent = '+';
+      } else {
+        answer.style.maxHeight = answer.scrollHeight + "px";
+        btn.querySelector('.faq-icon').textContent = '−';
+      }
+    });
+  });
+});
+
+
+// const counters = document.querySelectorAll('.stat-number');
+
+// counters.forEach(counter => {
+//   const updateCount = () => {
+//     const target = +counter.getAttribute('data-target');
+//     const count = +counter.innerText;
+
+//     const increment = target / 200; // سرعة العد
+
+//     if(count < target){
+//       counter.innerText = Math.ceil(count + increment);
+//       setTimeout(updateCount, 20);
+//     } else {
+//       counter.innerText = target;
+//     }
+//   };
+
+//   updateCount();
+// });
+</script>
+
+<script>
+let endTime = localStorage.getItem("offerEndTime");
+
+if (!endTime) {
+  endTime = new Date().getTime() + 3 * 60 * 60 * 1000; // 3 ساعات
+  localStorage.setItem("offerEndTime", endTime);
+}
+
+function updateCountdown() {
+  const now = new Date().getTime();
+  const diff = endTime - now;
+
+  if (diff <= 0) {
+    document.getElementById("countdown").innerHTML = "انتهى العرض";
+    localStorage.removeItem("offerEndTime");
+    return;
+  }
+
+  const hours = Math.floor(diff / (1000 * 60 * 60));
+  const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+  document.getElementById("countdown").innerHTML =
+    `${String(hours).padStart(2,"0")} : ${String(minutes).padStart(2,"0")} : ${String(seconds).padStart(2,"0")}`;
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+</script>
+
+<script>
+function closeAlert() {
+  document.getElementById("topAlert").style.display = "none";
+  document.body.style.paddingTop = "0";
+}
+</script>
+ 
+
+<!-- الكمية المتبقية -->
+<!-- <script>
+const progressFill = document.querySelector('.progress-fill');
+const remainingText = document.querySelector('.remaining');
+
+// اضبط هنا نسبة الكمية المتبقية (مثلاً 70%)
+let remainingPercent = 70; 
+
+// بداية عرض الشريط
+progressFill.style.width = remainingPercent + '%';
+remainingText.textContent = remainingPercent + '%';
+
+// لو تحب نقدر نخليه **يتغير تلقائيًا كل فترة** لتشعر الحركة
+</script> -->
+
+
+<!-- قسم الإحصائيات -->
+<!-- <section class="stats">
+  <h2 class="section-title">إحصائياتنا</h2>
+  <div class="stats-list">
+    <div class="stat-item">
+      <span class="stat-number" data-target="1200">0</span>
+      <p>العملاء</p>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number" data-target="3500">0</span>
+      <p>الطلبات المنجزة</p>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number" data-target="500">0</span>
+      <p>المنتجات المباعة</p>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number" data-target="5">0</span>
+      <p>سنوات الخبرة</p>
+    </div>
+  </div>
+</section> -->
+<!-- يمكن إضافة قسم تواصل منفصل -->
+<!-- <section id="contact">
+  <h2>تواصل معنا</h2>
+  <p>اضغط على الزر التالي للاتصال عبر واتساب:</p>
+  <a href="https://wa.me/9647746968898" target="_blank">واتساب</a>
+</section> -->
+
+
+<!-- الفوتر -->
+
+ <!-- قسم آراء العملاء -->
+<section class="testimonials" id="costmors">
+  <h2 class="section-title">آراء العملاء</h2>
+  
+  <div class="testimonial-list">
+    <div class="testimonial-item">
+      <p class="testimonial-text">"خدمة رائعة وسريعة، أنصح بالتعامل معهم!"</p>
+      <h4 class="testimonial-name">- مريم</h4>
+    </div>
+    
+    <div class="testimonial-item">
+      <p class="testimonial-text">"المنتجات ممتازة والجودة عالية."</p>
+      <h4 class="testimonial-name">- سارة</h4>
+    </div>
+
+    <div class="testimonial-item">
+      <p class="testimonial-text">"تجربة شراء سهلة وسريعة، شكراً لكم!"</p>
+      <h4 class="testimonial-name">- فاطمة</h4>
+    </div>
+  </div>
+</section>
+
+  
+ <!-- <section class="testimonials">
+  <h2>💬 آراء العملاء</h2>
+  <div class="testimonial-container">
+    <div class="testimonial active">
+      <p>"المنتجات رائعة وجودتها ممتازة!"</p>
+      <h4>سارة</h4>
+    </div>
+    <div class="testimonial">
+      <p>"خدمة الطلب سريعة جدًا وأنصح الجميع!"</p>
+      <h4>محمد</h4>
+    </div>
+    <div class="testimonial">
+      <p>"اشتريت بنطال عصري وكان ممتاز!"</p>
+      <h4>ليلى</h4>
+    </div>
+  </div>
+</section>
+
+<script>
+const testimonials = document.querySelectorAll('.testimonial');
+let current = 0;
+
+setInterval(() => {
+  testimonials[current].classList.remove('active');
+  current = (current + 1) % testimonials.length;
+  testimonials[current].classList.add('active');
+}, 4000); // كل 4 ثواني يظهر تعليق جديد
+</script> -->
+
+<!-- قسم الأسئلة الشائعة -->
+<section class="faq" id="math">
+  <h2 class="section-title">الأسئلة الشائعة</h2>
+  
+  <div class="faq-item">
+    <button class="faq-question">كيف يمكنني طلب المنتجات? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>يمكنك طلب المنتجات عن طريق الضغط على زر اطلب الان سيقوم بنقلك الى واتساب لتقوم بمراسلتنا وتطلب منتجك.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">كم تكلفة التوصيل? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>2000 دينار.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">ما هي طريقة الدفع المتاحة? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p> الدفع عند الاستلام.</p>
+    </div>
+  </div>
+    <div class="faq-item">
+    <button class="faq-question">هل يوجد توصيل مجاني?<span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>للطلبات التي تتجاوز قيمة 40 الف دينار.</p>
+    </div>
+  </div>
+</section>
+<!-- قسم العروض الخاصة -->
+<section class="special-offers">
+  <h2 class="section-title">العروض الخاصة والخصومات</h2>
+  
+  <div class="offers-list">
+    <div class="offer-item">
+      <span class="offer-badge">خصم 20%</span>
+      <img src="product1.jpg" alt="منتج 1">
+      <h3 class="offer-name">منتج 1</h3>
+      <p class="offer-price"><span class="old-price">30 الف</span> <span class="new-price">25 الف</span></p>
+    </div>
+    
+    <div class="offer-item">
+      <span class="offer-badge">خصم 15%</span>
+      <img src="product2.jpg" alt="منتج 2">
+      <h3 class="offer-name">منتج 2</h3>
+      <p class="offer-price"><span class="old-price">40$</span> <span class="new-price">34$</span></p>
+    </div>
+
+    <div class="offer-item">
+      <span class="offer-badge">خصم 10%</span>
+      <img src="product3.jpg" alt="منتج 3">
+      <h3 class="offer-name">منتج 3</h3>
+      <p class="offer-price"><span class="old-price">50$</span> <span class="new-price">45$</span></p>
+    </div>
+
+<!-- الكمية المتبقية -->
+ <!-- <div class="offer-progress">
+  <p>🔥 العرض متاح الآن! الكمية المتبقية:</p>
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 70%;"></div>
+  </div>
+  <span class="remaining">70%</span>
+</div> -->
+
+    <!-- العداد -->
+    <div class="countdown-box">
+  <p> العرض ينتهي خلال</p>
+  <div id="countdown">00 : 00 : 00</div>
+</div>
+
+  </div>
+</section>
+
+
+<footer id="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>إطلالتي</h2>
+      <p>أفضل صيحات الموضة بين يديك</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>روابط سريعة</h3>
+      <ul>
+        <li><a href="#">الرئيسية</a></li>
+        <li><a href="#">المنتجات</a></li>
+        <li><a href="https://wa.me/9647746968898" target="_blank">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h3>تابعنا</h3>
+      <a href="https://wa.me/9647746968898" target="_blank">واتساب</a>
+      <a href="#" target="_blank">إنستغرام</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 متجر إطلالتي - جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+<button id="back-to-top">⬆</button>
+<script>
+const backToTop = document.getElementById("back-to-top");
+
+// إظهار الزر بعد تمرير 200px
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 200) {
+    backToTop.style.display = "block";
+  } else {
+    backToTop.style.display = "none";
+  }
+});
+
+// عند الضغط على الزر
+backToTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+</script>
+
+
+
+<!-- الرسال الوهمية -->
+<!-- <div id="live-notifications"></div>
+<script>
+const names = ["محمد", "علي", "سارة", "أحمد", "ليلى", "حسين", "نور", "زينب", "مصطفى", "فاطمة"];
+
+const products = [
+  "حذاء رياضي",
+  "قميص شبابي",
+  "ساعة يد",
+  "حقيبة ظهر",
+  "بنطال جينز",
+  "تيشيرت عصري"
+];
+
+function randomItem(arr) {
+  return arr[Math.floor(Math.random() * arr.length)];
+}
+
+function randomTime() {
+  const times = ["قبل دقيقة", "قبل 3 دقائق", "قبل 5 دقائق", "قبل لحظات"];
+  return randomItem(times);
+}
+
+function showNotification() {
+  const container = document.getElementById("live-notifications");
+  const note = document.createElement("div");
+  note.className = "notification";
+
+  note.textContent = `🛒 ${randomItem(names)} اشترى ${randomItem(products)} ${randomTime()}`;
+
+  container.appendChild(note);
+
+  setTimeout(() => {
+    note.style.opacity = 1;
+    note.style.transform = "translateX(0)";
+  }, 100);
+
+  setTimeout(() => {
+    note.style.opacity = 0;
+    note.style.transform = "translateX(120%)";
+    setTimeout(() => note.remove(), 500);
+  }, 4000);
+
+  // توقيت طبيعي متغير
+  setTimeout(showNotification, Math.random() * 7000 + 5000);
+}
+
+showNotification();
+</script> -->
+
+
+
+<!-- زر معلومات اكثر -->
+<script>
+function toggleInfo(btn) {
+  const info = btn.nextElementSibling;
+  info.style.display = info.style.display === "block" ? "none" : "block";
+}
+
+
+</script>
+
+<script>
+let cart = [];
+let selectedSize = "";
+let selectedColor = "";
+
+// دوال اختيار المقاس واللون
+function selectSize(el){
+  const all = el.parentElement.querySelectorAll("span");
+  all.forEach(s => s.classList.remove("active"));
+  el.classList.add("active");
+  selectedSize = el.textContent;
+}
+
+function selectColor(el){
+  const all = el.parentElement.querySelectorAll("span");
+  all.forEach(s => s.classList.remove("active"));
+  el.classList.add("active");
+  selectedColor = el.textContent;
+}
+
+// إضافة المنتج إلى السلة
+function addToCart(productName, color, size){
+
+  if(!color || !size){
+    alert("اختر المقاس واللون أولاً");
+    return;
+  }
+
+  cart.push({
+    name: productName,
+    color: color,
+    size: size
+  });
+
+  renderCart();
+  updateCartCount();
+  showToast();
+
+  // إزالة التحديد بعد الإضافة
+  document.querySelectorAll(".active").forEach(x => x.classList.remove("active"));
+  selectedSize = "";
+  selectedColor = "";
+}
+
+// عرض السلة
+function renderCart() {
+  const cartList = document.getElementById("cartList");
+  cartList.innerHTML = "";
+
+  cart.forEach((item, index) => {
+    const li = document.createElement("li");
+    li.innerHTML = `
+      <b>${item.name}</b><br>
+      المقاس: ${item.size} | اللون: ${item.color}
+    `;
+
+    const removeBtn = document.createElement("button");
+    removeBtn.textContent = "حذف";
+    removeBtn.onclick = () => removeFromCart(index);
+
+    li.appendChild(removeBtn);
+    cartList.appendChild(li);
+  });
+}
+
+// حذف منتج
+function removeFromCart(index) {
+  cart.splice(index, 1);
+  renderCart();
+  updateCartCount();
+}
+
+// تحديث عداد السلة
+function updateCartCount() {
+  const cartCount = document.getElementById("cartCount");
+  cartCount.textContent = cart.length;
+}
+
+// فتح وإغلاق السلة
+function toggleCart() {
+  const sidebar = document.getElementById("cartSidebar");
+  sidebar.classList.toggle("show");
+}
+
+// إرسال الطلب على واتساب
+function sendWhatsApp(phone = "9647746968898") {
+  if (cart.length === 0) {
+    alert("السلة فارغة!");
+    return;
+  }
+
+  let message = "مرحبًا، أريد طلب:\n\n";
+  cart.forEach(item => {
+    message += `- ${item.name}\n`;
+    message += `  اللون: ${item.color}\n`;
+    message += `  المقاس: ${item.size}\n\n`;
+  });
+
+  const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+  window.open(url, "_blank");
+}
+
+// الرسالة الصغيرة (toast)
+function showToast() {
+  const toast = document.getElementById("toast");
+  toast.classList.add("show");
+  setTimeout(() => toast.classList.remove("show"), 2000); // تظهر 2 ثانية
+}
+</script>
+<!-- 
+//  لجعل الصور تظهر تدريجيا -->
+</script>
+<script>
+  const cards = document.querySelectorAll('.card');
+window.addEventListener('scroll', () => {
+  cards.forEach(card => {
+    const rect = card.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 100) {
+      card.classList.add('visible');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
